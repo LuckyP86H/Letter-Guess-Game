@@ -22,7 +22,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.72.2",
+    "@cloudflare/vite-plugin": "^2.0.3",
     "@types/bun": "^1.4.5",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
