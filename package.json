@@ -23,13 +23,13 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.72.2",
-    "@types/bun": "^1.4.5",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "@types/bun": "^1.5.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "typescript": "~6.0.3",
     "vite": "^8",
     "vite-plugin-solid": "^2.11.17",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.2"
   },
   "engines": {
     "node": ">=24"
