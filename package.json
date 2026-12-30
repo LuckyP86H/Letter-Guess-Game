@@ -17,19 +17,19 @@
   },
   "dependencies": {
     "arctic": "^3.7.0",
-    "hono": "^4.13.21",
+    "hono": "^5.0.3",
     "solid-js": "^1.9.18",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.72.2",
-    "@types/bun": "^1.4.5",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "@types/bun": "^1.5.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "typescript": "~6.0.3",
     "vite": "^8",
     "vite-plugin-solid": "^2.11.17",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.177.0"
   },
   "overrides": {
     "parse5": "^8.1.1"

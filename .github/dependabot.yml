@@ -12,6 +12,12 @@ updates:
       # TypeScript 7 drops the JS API that tooling relies on; stay on 6.x until that changes.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # 2.x needs the move to cloudflare.config.ts and the cf CLI; do that as its own change.
+      - dependency-name: "@cloudflare/vite-plugin"
+        update-types: ["version-update:semver-major"]
+      # Solid 2 changes component APIs; upgrade it by hand.
+      - dependency-name: "solid-js"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
