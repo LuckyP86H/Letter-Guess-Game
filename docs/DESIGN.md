@@ -88,3 +88,5 @@ The reducer is `reduce(state, event) → { state, effects }`. The Durable Object
 Chat, public matchmaking, email login, and a word-list mode. Each is easy to add later on this structure.
 
 TypeScript stays on 6.x: Dependabot major bumps for it are ignored in `.github/dependabot.yml` until the toolchain supports 7.
+
+The `overrides` in `package.json` pin transitive build-time dependencies past high-severity advisories their parents have not caught up with: `parse5` `^8.1.1` (GHSA-wp8c-jm64-5g84; `babel-plugin-jsx-dom-expressions` still asks for `^7`) and `ws` `^8.23.4` (GHSA-8862-65x6-997w and GHSA-25qv-j4h4-x525; Wrangler, Miniflare, and `@cloudflare/vite-plugin` still pin `8.23.1`). Neither ships in the Worker. Remove an override once every parent resolves to a fixed version on its own; CI's `bun audit --audit-level=high` step is the check that says whether it is still needed.
